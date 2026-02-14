@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hekate"
+version = "0.1.0"
+description = "Conversational CLI for k6 load test monitoring"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "strands-agents[ollama]>=1.26.0",
+    "requests>=2.31.0",
+    "sseclient-py>=1.8.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+hekate = "hekate.cli:main"
